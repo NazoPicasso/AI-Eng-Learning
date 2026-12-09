@@ -1,0 +1,60 @@
+site_name: Ground Up AI
+site_description: Learn AI engineering by building it, written by a learner for learners.
+site_url: https://YOUR-USERNAME.github.io/ground-up-ai/
+repo_url: https://github.com/YOUR-USERNAME/ground-up-ai
+repo_name: YOUR-USERNAME/ground-up-ai
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - scheme: slate
+      toggle: {icon: material/weather-sunny, name: Light mode}
+
+markdown_extensions:
+  - admonition
+  - tables
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - How it works: how-it-works.md
+  - Curriculum:
+    - Phase 0 - Foundations:
+      - Overview: phases/00-foundations/index.md
+      - "01 Python you actually need: stats from scratch": phases/00-foundations/01-python-toolkit/index.md
+    - Phase 1 - Math for ML:
+      - Overview: phases/01-math/index.md
+    - Phase 2 - Classical ML:
+      - Overview: phases/02-classical-ml/index.md
+    - Phase 3 - Neural Networks:
+      - Overview: phases/03-neural-nets/index.md
+    - Phase 4 - Language Models:
+      - Overview: phases/04-language-models/index.md
+    - Phase 5 - Working with LLMs:
+      - Overview: phases/05-llm-apps/index.md
+    - Phase 6 - Agents:
+      - Overview: phases/06-agents/index.md
+    - Phase 7 - Ship It:
+      - Overview: phases/07-ship-it/index.md
+  - Mastery gates: mastery.md
+  - Glossary: glossary.md
