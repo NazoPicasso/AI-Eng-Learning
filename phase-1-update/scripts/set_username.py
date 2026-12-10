@@ -6,7 +6,7 @@ Run once from the repository root, before your first push:
 It replaces the placeholder in the README, mkdocs.yml, LICENSE and the setup guide.
 Lesson pages under docs/phases/ are left alone, because their examples tell the
 READER to use their own name. After the placeholder is replaced, running this again
-does nothing; to change your name later, edit those files by hand.
+does nothing; to change your name later, edit those files manually.
 """
 import re
 import sys
