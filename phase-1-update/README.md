@@ -5,7 +5,8 @@
 ![lessons](https://img.shields.io/badge/lessons%20written-12%2F48-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
-**Read it on the site:** https://YOUR-USERNAME.github.io/ground-up-ai/
+**Read it on the site:** https://YOUR-USERNAME.github.io/ground-up-ai/. i will make proper amends to this later 
+
 
 ## Why this exists
 
