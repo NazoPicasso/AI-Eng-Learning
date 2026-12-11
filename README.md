@@ -9,7 +9,7 @@
 
 ## Why this exists
 
-Most AI material is written by people who forgot what it felt like to be confused. Here every lesson is written *after* I learned the topic, and every lesson has a "What confused me" section and a "Break it" experiment. The rule is simple: build the small version by hand first, then see what the production library does for you.
+Most AI material is written by people who forgot what it felt like to be confused. Here every lesson is written based on what I learned the topic, and every lesson has a "What confused me" section and a "Break it" experiment. The rule is simple: build the small version by hand first, then see what the production library does for you.
 
 Inspired by the structure of [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch). All lessons here are written independently.
 
