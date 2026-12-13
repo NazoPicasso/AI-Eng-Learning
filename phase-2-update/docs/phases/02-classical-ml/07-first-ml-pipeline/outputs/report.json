@@ -1,0 +1,46 @@
+{
+  "baseline_test_accuracy": 0.6267605633802817,
+  "cv_f1_by_model": {
+    "logistic, l2 = 0.01": {
+      "mean": 0.9709735231659782,
+      "std": 0.018949907831893115
+    },
+    "logistic, l2 = 0.1": {
+      "mean": 0.957217605171502,
+      "std": 0.014703799740236223
+    },
+    "logistic, no penalty": {
+      "mean": 0.9712925783893527,
+      "std": 0.021484048849505416
+    },
+    "majority baseline": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "nearest centroid": {
+      "mean": 0.9076499993152278,
+      "std": 0.0288503610527983
+    }
+  },
+  "environment": {
+    "numpy": "2.5.4",
+    "python": "3.12.3"
+  },
+  "malignant_fraction_test": 0.3732394366197183,
+  "malignant_fraction_train": 0.37236533957845436,
+  "n_test": 142,
+  "n_train": 427,
+  "seed": 0,
+  "selected_model": "logistic, no penalty",
+  "test": {
+    "accuracy": 0.971830985915493,
+    "f1": 0.9607843137254902,
+    "fn": 4,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.9245283018867925,
+    "tn": 89,
+    "tp": 49
+  },
+  "test_auc": 0.9864320542717829
+}
